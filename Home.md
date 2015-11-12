@@ -9,6 +9,8 @@
 
 ## Activityのライフサイクル
 
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/life-cycle.png" width="662px">
+
 
 ## Viewのidについて
 * レイアウト(xml)上で定義したViewを、ロジック(java)側から参照するための識別子
@@ -29,6 +31,9 @@
 * ユーザに重大な影響を及ぼしうる機能を利用する際にはPermissionが必要となる
 * アプリが要求するPermissionは、Google PLAYからアプリをインストールする際に一覧表示される
  * Android 6.0では、その機能を利用しようとした時に確認ダイアログが表示されるようになった
+
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/permission.png" width="200px">
+
 * [Android Developers](http://developer.android.com/intl/ja/reference/android/Manifest.permission.html)から利用頻度の高いものを抜粋しておく
 
 |名称|説明|
@@ -51,4 +56,7 @@
 * 画面上部のActionBarに配置されるボタン
 * ActionBarに常時表示するか、右端のメニュー内に配置するか、をボタン毎に指定できる
 * Androidの標準的なUIの1つで、Android 4.0で導入された
- * それ以前の端末にはメニューキー(物理ボタン)が存在し、デザインも異なっていた
+ * それ以前の端末にはメニューキーが存在し、デザインも異なっていた（左：Android 5.0、右：Android 2.3）
+
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu.png" width="240px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu_old.png" width="240px">
