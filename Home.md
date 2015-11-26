@@ -101,3 +101,7 @@ public class MainActivity entends Activity {
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu_old.png" width="240px">
 
 * どんなアイコン素材が用意されているか知りたい時は、[このサイト](http://androiddrawables.com/Menu.html)が役立つ
+
+***
+
+[トップに戻る](https://github.com/rironriron/UTdroid_Lecture/wiki)
