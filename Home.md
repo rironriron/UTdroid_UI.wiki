@@ -13,6 +13,8 @@
  * メニューの内容
 * res/values/strings.xml
  * 文字列の定義
+* res/values/styles.xml
+ * 基本的な色設定
 
 ## Activityのライフサイクル
 * Activityとは、ざっくり言うとアプリの1つの画面に対応するロジックが記載されたもの
