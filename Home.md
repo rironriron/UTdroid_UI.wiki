@@ -21,7 +21,7 @@
 * 通常はActivityクラスを継承（extends）して用いる
 
 ```
-public class MainActivity entends Activity {
+public class MainActivity extends Activity {
 ```
 
 * ユーザとアプリの接点として機能すべく、さまざまなイベントやメソッドが定義されている
