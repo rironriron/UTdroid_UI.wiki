@@ -54,7 +54,7 @@ public class MainActivity extends Activity {
 
 
 ## Viewのidについて
-* レイアウト(xml)上で定義したViewを、ロジック(java)側から参照するための識別子
+* レイアウト(xml)上で定義したViewを、ロジック(Java)側から参照するための識別子
 * アプリ内で一意な名前を付けることが望ましい
     * 実用上は、1つの画面内で重複が無ければ良い
 * 明確な命名規則はないが、筆者は下記のようにすることが多い
@@ -68,10 +68,28 @@ public class MainActivity extends Activity {
     * 多少長くても気にしない　→ IDEの補完機能を活用する。変数名の省略は可読性を低下させるので避ける
 
 
+## メニュー
+* 画面上部のActionBarに配置されるボタン
+* ActionBarに常時表示するか、右端のメニュー内に配置するか、をボタン毎に指定できる
+* Androidの標準的なUIの1つで、Android 4.0で導入された
+    * それ以前の端末にはメニューキーが存在し、デザインも異なっていた（左：Android 5.0、右：Android 2.3）
+
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu_old.png" width="200px">
+
+* どんなアイコン素材が用意されているか知りたい時は、[このサイト](http://androiddrawables.com/Menu.html)が役立つ
+
+
 ## Permission
 * ユーザに重大な影響を及ぼしうる機能を利用する際にはPermissionが必要となる
-* アプリが要求するPermissionは、Google PLAYからアプリをインストールする際に一覧表示される
-    * Android 6.0では、その機能を利用しようとした時に確認ダイアログが表示されるようになった
+    * AndroidManifest.xml内に宣言する
+```
+    <!-- バイブレータを使用するためのパーミッション宣言 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+```
+* アプリが要求するPermissionは、Google Playからアプリをインストールする際に一覧表示される
+    * Android 6.0以降では、その機能を利用しようとした時に確認ダイアログが表示される
+    * このダイアログを出す手続きは、アプリ開発者が明示的に行う必要がある
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/permission.png" width="200px">
 
@@ -91,18 +109,6 @@ public class MainActivity extends Activity {
 |VIBRATE|バイブレータの利用|
 |WAKE_LOCK|WakeLockの取得|
 |WRITE_EXTERNAL_STORAGE|SDカードへの書き込み|
-
-
-## メニュー
-* 画面上部のActionBarに配置されるボタン
-* ActionBarに常時表示するか、右端のメニュー内に配置するか、をボタン毎に指定できる
-* Androidの標準的なUIの1つで、Android 4.0で導入された
-    * それ以前の端末にはメニューキーが存在し、デザインも異なっていた（左：Android 5.0、右：Android 2.3）
-
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu.png" width="240px">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu_old.png" width="240px">
-
-* どんなアイコン素材が用意されているか知りたい時は、[このサイト](http://androiddrawables.com/Menu.html)が役立つ
 
 ***
 
