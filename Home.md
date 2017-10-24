@@ -1,7 +1,6 @@
 # 画面UI
 * このサンプルコードでは、ボタンやテキストボックスなど基本的な画面UIの使い方を紹介する
 * 画面レイアウトを思い通りに自由に構成できるようになることを目指す
-* 細かい話は、[画面レイアウトの基礎](https://github.com/rironriron/UTdroid_Lecture/wiki/Screen-Layout)を参照
 
 #### 確認すべきファイル
 * manifests/AndroidManifest.xml
@@ -18,8 +17,13 @@
     * 基本的な色設定
 
 
+## ロジック
+* 細かい話は、ソースコード中のコメントを参照
 
-## Viewのidについて
+
+## 画面レイアウト
+* 細かい話は、[画面レイアウトの基礎](https://github.com/rironriron/UTdroid_Lecture/wiki/Screen-Layout)を参照
+#### Viewのidについて
 * レイアウト(xml)上で定義したViewを、ロジック(Java)側から参照するための識別子
 * アプリ内で一意な名前を付けることが望ましい
     * 実用上は、1つの画面内で重複が無ければ良い
@@ -36,15 +40,42 @@
 
 ## メニュー
 * 画面上部のActionBarに配置されるボタン
-* ActionBarに常時表示するか、右端のメニュー内に配置するか、をボタン毎に指定できる
 * Androidの標準的なUIの1つで、Android 4.0で導入された
     * それ以前の端末にはメニューキーが存在し、デザインも異なっていた（左：Android 5.0、右：Android 2.3）
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu.png" width="200px">
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_UI/menu_old.png" width="200px">
 
-* どんなアイコン素材が用意されているか知りたい時は、[このサイト](http://androiddrawables.com/Menu.html)が役立つ
+* アイコンと表示順序、タイトルを指定できる
+    * どんなアイコン素材が用意されているか知りたい時は、[このサイト](http://androiddrawables.com/Menu.html)が役立つ
+```
+    android:icon="@android:drawable/ic_menu_info_details"
+    android:orderInCategory="100"
+    android:title="@string/action_notify"
+```
+* ActionBarに常時表示するか、右端のメニュー内に配置するか、をボタン毎に指定できる
+```
+    app:showAsAction="always"
+```
+```
+    app:showAsAction="never"
+```
 
+
+## 文字列の定義
+* res/values/strings.xml内で定義する
+    * nameと内容が1セットになっている（下記の例では「app_name」と「UTdroid_UI」）
+```
+    <string name="app_name">UTdroid_UI</string>
+```
+* Javaのソースコード内から参照する時は、「R.string.」の後にnameを書く
+```
+    setTitle(R.string.app_name);
+```
+* xml内から参照する時は、「@string/」の後にnameを書く
+```
+    android:label="@string/app_name"
+```
 
 ## Permission
 * ユーザに重大な影響を及ぼしうる機能を利用する際にはPermissionが必要となる
